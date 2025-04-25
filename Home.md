@@ -1,8 +1,8 @@
 Welcome to the vidmerger wiki!
 
-# Runbooks
+# 🚀 Runbooks
 
-## How to publish new versions
+## 🚀 Publish new version
 
 1. Update all old versions everywhere except in [CHANGELOG.md](https://github.com/tgotwig/vidmerger/blob/main/CHANGELOG.md) to `x.y.z`
 1. Update the `body: |` content from [release.yml](https://github.com/tgotwig/vidmerger/blob/main/.github/workflows/release.yml) with the newest section of [CHANGELOG.md](https://github.com/tgotwig/vidmerger/blob/main/CHANGELOG.md).
